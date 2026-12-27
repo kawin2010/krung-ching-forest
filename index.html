@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="เว็บไซต์เรียนรู้ธรรมชาติป่ากรุงชิง สัตว์ป่า นก พรรณไม้ ข่าวสาร และแหล่งอ้างอิง" />
+  <meta name="theme-color" content="#183d2f" />
+  <title>ป่ากรุงชิง | เรียนรู้ธรรมชาติ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement" id="announcement">
+    <span class="announcement-dot"></span>
+    <span id="announcementText">พื้นที่แห่งการเรียนรู้ธรรมชาติ — สำรวจเรื่องราวของป่ากรุงชิง</span>
+    <button class="announcement-close" aria-label="ปิดประกาศ" id="closeAnnouncement">×</button>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="กลับหน้าแรก">
+      <span class="brand-mark">K<span>·</span>C</span>
+      <span class="brand-name">KRUNG CHING <small>FOREST JOURNAL</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#story">รู้จักผืนป่า</a>
+      <a href="#explore">สำรวจธรรมชาติ</a>
+      <a href="#stories">บทความ</a>
+      <a href="#updates">ข่าวสาร</a>
+      <a href="#references">แหล่งอ้างอิง</a>
+      <button class="nav-share" id="shareButton">แบ่งปันเว็บไซต์ ↗</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2200&q=85" alt="ป่าดิบชื้นเขียวชอุ่ม" />
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">NAKHON SI THAMMARAT · THAILAND</p>
+        <h1>ธรรมชาติ<br><em>มีเรื่องราว</em></h1>
+        <p class="hero-lead">เปิดมุมมองใหม่ของผืนป่ากรุงชิง<br>ผ่านความหลากหลายของชีวิตและระบบนิเวศ</p>
+        <a class="button button-light" href="#explore">เริ่มสำรวจ <span>↘</span></a>
+      </div>
+      <div class="hero-caption">A JOURNEY INTO THE RAINFOREST <span>01 / 04</span></div>
+    </section>
+
+    <section class="intro-section section-wrap" id="story">
+      <div class="section-kicker">01 — THE FOREST</div>
+      <div class="intro-grid">
+        <div>
+          <p class="eyebrow">ABOUT KRUNG CHING</p>
+          <h2 class="display-heading">ผืนป่าที่ซ่อน<br><em>ความมหัศจรรย์</em></h2>
+        </div>
+        <div class="intro-copy">
+          <p>ป่ากรุงชิงตั้งอยู่ในพื้นที่อุทยานแห่งชาติเขาหลวง อำเภอนบพิตำ จังหวัดนครศรีธรรมราช เป็นพื้นที่ธรรมชาติที่มีเรื่องราวของป่า น้ำตก พืชพรรณ และสิ่งมีชีวิตหลากหลายชนิด</p>
+          <p class="muted">เว็บไซต์นี้จัดทำขึ้นเพื่อรวบรวมและเผยแพร่ความรู้เกี่ยวกับธรรมชาติ โดยแสดงแหล่งที่มาของข้อมูลเพื่อให้ผู้อ่านสามารถตรวจสอบต่อได้</p>
+          <a class="text-link" href="#references">ดูแหล่งข้อมูลของเรา <span>↗</span></a>
+        </div>
+      </div>
+      <div class="intro-photo">
+        <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1800&q=85" alt="แสงแดดส่องผ่านเรือนยอดไม้ในป่า" loading="lazy" />
+        <span>FOREST / FIELD NOTES</span>
+      </div>
+    </section>
+
+    <section class="explore-section" id="explore">
+      <div class="section-wrap">
+        <div class="section-top">
+          <div>
+            <div class="section-kicker light-kicker">02 — EXPLORE</div>
+            <p class="eyebrow light">DISCOVER THE BIODIVERSITY</p>
+            <h2 class="display-heading light-heading">สำรวจชีวิต<br><em>ในผืนป่า</em></h2>
+          </div>
+          <p class="section-side-note">จากสิ่งมีชีวิตขนาดเล็ก<br>สู่ความยิ่งใหญ่ของระบบนิเวศ</p>
+        </div>
+        <div class="category-grid">
+          <a class="category-card category-large" href="#species" data-category="สัตว์ป่า">
+            <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1200&q=85" alt="สัตว์ป่าในธรรมชาติ" loading="lazy" />
+            <span class="category-number">01</span><span class="category-info"><small>WILDLIFE</small><strong>สัตว์ป่า</strong><i>สำรวจเพิ่มเติม ↗</i></span>
+          </a>
+          <a class="category-card" href="#species" data-category="นก">
+            <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=1000&q=85" alt="นกในป่าธรรมชาติ" loading="lazy" />
+            <span class="category-number">02</span><span class="category-info"><small>BIRDS</small><strong>นกกรุงชิง</strong><i>สำรวจเพิ่มเติม ↗</i></span>
+          </a>
+          <a class="category-card" href="#species" data-category="พรรณไม้">
+            <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1000&q=85" alt="พืชพรรณในป่า" loading="lazy" />
+            <span class="category-number">03</span><span class="category-info"><small>BOTANICAL</small><strong>พรรณไม้</strong><i>สำรวจเพิ่มเติม ↗</i></span>
+          </a>
+          <a class="category-card category-wide" href="#places">
+            <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1400&q=85" alt="น้ำตกกลางป่า" loading="lazy" />
+            <span class="category-number">04</span><span class="category-info"><small>LANDSCAPE & ECOSYSTEM</small><strong>เขาหลวงและแหล่งธรรมชาติ</strong><i>สำรวจเพิ่มเติม ↗</i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="species-section section-wrap" id="species">
+      <div class="section-kicker">03 — FIELD GUIDE</div>
+      <div class="section-heading-row">
+        <div><p class="eyebrow">A CLOSER LOOK</p><h2 class="display-heading">บันทึกจาก<br><em>ธรรมชาติ</em></h2></div>
+        <div class="search-area">
+          <label for="searchInput">ค้นหาความรู้</label>
+          <div class="search-box"><input id="searchInput" type="search" placeholder="ค้นหาชื่อสิ่งมีชีวิต..." /><button id="searchButton" aria-label="ค้นหา">⌕</button></div>
+        </div>
+      </div>
+      <div class="filter-row" id="filterRow">
+        <button class="filter-chip active" data-filter="ทั้งหมด">ทั้งหมด</button>
+        <button class="filter-chip" data-filter="สัตว์ป่า">สัตว์ป่า</button>
+        <button class="filter-chip" data-filter="นก">นก</button>
+        <button class="filter-chip" data-filter="พรรณไม้">พรรณไม้</button>
+        <button class="filter-chip" data-filter="สถานที่">สถานที่</button>
+      </div>
+      <div class="field-grid" id="fieldGrid">
+        <article class="field-card">
+          <img src="https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=900&q=80" alt="ตัวอย่างสัตว์ป่า" loading="lazy" />
+          <div class="field-card-body"><span class="tag">ตัวอย่าง · สัตว์ป่า</span><h3>สมเสร็จ</h3><p>ตัวอย่างรายการสำหรับแสดงรูปแบบข้อมูล กรุณาตรวจสอบการพบในพื้นที่และแหล่งอ้างอิงก่อนเผยแพร่</p><span class="scientific">Tapirus indicus</span></div>
+        </article>
+        <article class="field-card">
+          <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=900&q=80" alt="ตัวอย่างนก" loading="lazy" />
+          <div class="field-card-body"><span class="tag">ตัวอย่าง · นก</span><h3>นกเงือก</h3><p>กลุ่มนกที่มีบทบาทต่อระบบนิเวศป่า ควรระบุชนิดให้ชัดเจนก่อนเพิ่มข้อมูลรายชนิด</p><span class="scientific">Bucerotidae</span></div>
+        </article>
+        <article class="field-card">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=80" alt="ตัวอย่างพืช" loading="lazy" />
+          <div class="field-card-body"><span class="tag">ตัวอย่าง · พรรณไม้</span><h3>พืชพรรณป่าดิบชื้น</h3><p>รวบรวมชนิดพืชพร้อมชื่อวิทยาศาสตร์ ลักษณะเด่น และหลักฐานแหล่งที่พบ</p><span class="scientific">Plant diversity</span></div>
+        </article>
+      </div>
+      <p class="data-note">หมายเหตุ: เนื้อหาบางส่วนเป็นตัวอย่างการจัดวาง ไม่ใช่บัญชีชนิดพันธุ์ที่ยืนยันแล้วในป่ากรุงชิง</p>
+    </section>
+
+    <section class="quote-band">
+      <div class="quote-mark">“</div>
+      <p>การเรียนรู้ธรรมชาติ<br>เริ่มต้นจากการสังเกตและตั้งคำถาม</p>
+      <span>LEARN · EXPLORE · CONSERVE</span>
+    </section>
+
+    <section class="stories-section section-wrap" id="stories">
+      <div class="section-kicker">04 — JOURNAL</div>
+      <div class="section-heading-row">
+        <div><p class="eyebrow">READ & DISCOVER</p><h2 class="display-heading">เรื่องเล่า<br><em>จากผืนป่า</em></h2></div>
+        <a class="text-link" href="#updates">ข่าวสารทั้งหมด ↗</a>
+      </div>
+      <div class="story-grid">
+        <article class="story-feature"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=85" alt="ป่าดิบชื้น" loading="lazy" /><div><span class="tag">NATURE / KNOWLEDGE</span><h3>ทำความรู้จักระบบนิเวศป่าดิบชื้น</h3><p>เรียนรู้ความสัมพันธ์ของสิ่งมีชีวิตและสภาพแวดล้อมในผืนป่า</p><a class="text-link" href="#references">อ่านและตรวจสอบแหล่งข้อมูล ↗</a></div></article>
+        <article class="story-small"><span class="story-index">FIELD NOTE 02</span><h3>น้ำตกและเส้นทางธรรมชาติ</h3><p>ทำความรู้จักภูมิประเทศและแหล่งเรียนรู้ทางธรรมชาติในพื้นที่</p><a class="text-link" href="#places">สำรวจเพิ่มเติม ↗</a></article>
+        <article class="story-small"><span class="story-index">FIELD NOTE 03</span><h3>เหตุใดการอนุรักษ์จึงสำคัญ</h3><p>ชวนมองคุณค่าของความหลากหลายทางชีวภาพ</p><a class="text-link" href="#about">รู้จักโครงการ ↗</a></article>
+      </div>
+    </section>
+
+    <section class="updates-section" id="updates">
+      <div class="section-wrap">
+        <div class="section-kicker light-kicker">05 — LATEST UPDATES</div>
+        <div class="updates-heading"><div><p class="eyebrow light">NEWS & ANNOUNCEMENTS</p><h2 class="display-heading light-heading">ข่าวสารและ<br><em>ประชาสัมพันธ์</em></h2></div><p class="section-side-note">ติดตามข่าว กิจกรรม<br>และเนื้อหาใหม่จากทีมงาน</p></div>
+        <div class="updates-list" id="updatesList">
+          <article><span>ประกาศ / 01</span><div><h3>พื้นที่ประชาสัมพันธ์ข่าวสารใหม่</h3><p>ผู้ดูแลเว็บไซต์สามารถเพิ่มข่าว กิจกรรม และประกาศต่าง ๆ ผ่านระบบจัดการเนื้อหาเมื่อเชื่อมต่อฐานข้อมูลแล้ว</p></div><small>อัปเดตภายหลัง</small></article>
+          <article><span>แหล่งเรียนรู้ / 02</span><div><h3>เพิ่มเว็บไซต์และแหล่งเรียนรู้ที่เกี่ยวข้อง</h3><p>รวบรวมลิงก์จากหน่วยงานและแหล่งข้อมูลที่เชื่อถือได้ พร้อมตรวจสอบก่อนเผยแพร่</p></div><small>อัปเดตภายหลัง</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="places-section section-wrap" id="places">
+      <div class="section-kicker">06 — VISIT & LEARN</div>
+      <div class="place-panel">
+        <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=1600&q=85" alt="น้ำตกในป่าธรรมชาติ" loading="lazy" />
+        <div class="place-overlay"></div>
+        <div class="place-content"><p class="eyebrow light">KHAO LUANG · NAKHON SI THAMMARAT</p><h2 class="display-heading light-heading">ธรรมชาติ<br>ที่ควรค่าแก่<br><em>การเรียนรู้</em></h2><p>เชื่อมโยงข้อมูลสถานที่ เส้นทาง และแผนที่สำหรับการเรียนรู้ โดยคำนึงถึงความปลอดภัยและการอนุรักษ์</p><a class="button button-light" href="#references">ดูข้อมูลอ้างอิง <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="references-section section-wrap" id="references">
+      <div class="section-kicker">07 — SOURCES & CREDITS</div>
+      <div class="section-heading-row"><div><p class="eyebrow">TRANSPARENCY MATTERS</p><h2 class="display-heading">ข้อมูลที่ตรวจสอบได้<br><em>ที่มาที่ชัดเจน</em></h2></div><p class="section-side-note dark-note">ทุกข้อมูลควรมีแหล่งอ้างอิง<br>และเครดิตภาพที่เหมาะสม</p></div>
+      <div class="reference-grid">
+        <article><span class="reference-icon">01</span><h3>แหล่งอ้างอิงข้อมูล</h3><p>ระบุชื่อผู้เขียน หน่วยงาน ชื่อบทความ วันที่เผยแพร่ และลิงก์ต้นทางของข้อมูลแต่ละรายการ</p></article>
+        <article><span class="reference-icon">02</span><h3>เครดิตภาพและสื่อ</h3><p>ระบุเจ้าของภาพ แหล่งที่มา และเงื่อนไขการใช้งานก่อนนำภาพขึ้นเว็บไซต์</p></article>
+        <article><span class="reference-icon">03</span><h3>ตรวจสอบข้อมูล</h3><p>แยกข้อมูลที่พบในป่ากรุงชิง ข้อมูลระดับตำบล และข้อมูลระดับอุทยานให้ชัดเจน</p></article>
+      </div>
+      <div class="source-links">
+        <h3>แหล่งข้อมูลเริ่มต้นสำหรับการศึกษา</h3>
+        <a href="https://www.dnp.go.th/" target="_blank" rel="noopener">กรมอุทยานแห่งชาติ สัตว์ป่า และพันธุ์พืช ↗</a>
+        <a href="https://www.wu.ac.th/" target="_blank" rel="noopener">มหาวิทยาลัยวลัยลักษณ์ ↗</a>
+        <a href="https://www.tat.or.th/" target="_blank" rel="noopener">การท่องเที่ยวแห่งประเทศไทย ↗</a>
+        <p class="data-note">ลิงก์เหล่านี้เป็นจุดเริ่มต้นในการค้นคว้า ไม่ได้หมายความว่าทุกข้อความบนเว็บไซต์ได้รับการยืนยันจากหน่วยงานเหล่านี้แล้ว</p>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-wrap about-grid">
+        <div><div class="section-kicker light-kicker">08 — ABOUT THIS PROJECT</div><p class="eyebrow light">MADE FOR LEARNING</p><h2 class="display-heading light-heading">เบื้องหลัง<br><em>เว็บไซต์นี้</em></h2></div>
+        <div class="about-copy"><p>เว็บไซต์ให้ความรู้เกี่ยวกับป่ากรุงชิงจัดทำขึ้นเพื่อเป็นแหล่งเรียนรู้เกี่ยวกับธรรมชาติ ความหลากหลายทางชีวภาพ และการอนุรักษ์ พร้อมรวบรวมแหล่งอ้างอิงเพื่อส่งเสริมการเรียนรู้อย่างมีความรับผิดชอบ</p><div class="credits"><div><small>ผู้จัดทำ</small><strong>[ใส่ชื่อผู้จัดทำและสมาชิกทีม]</strong></div><div><small>สถานศึกษา</small><strong>[ใส่ชื่อสถานศึกษา]</strong></div><div><small>อาจารย์ที่ปรึกษา</small><strong>[ใส่ชื่ออาจารย์ ถ้ามี]</strong></div><div><small>ปีที่จัดทำ</small><strong>2026</strong></div></div><button class="outline-button" id="aboutShare">แบ่งปันโครงการ ↗</button></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top"><a class="brand brand-footer" href="#home"><span class="brand-mark">K<span>·</span>C</span><span class="brand-name">KRUNG CHING <small>FOREST JOURNAL</small></span></a><p>Explore with curiosity.<br>Respect every living thing.</p><div class="footer-actions"><button id="copyLink">คัดลอกลิงก์เว็บไซต์</button><button id="showQr">แสดง QR Code</button></div></div>
+    <div class="footer-bottom"><span>© 2026 Krung Ching Forest Educational Website</span><span>จัดทำเพื่อการศึกษา · โปรดตรวจสอบแหล่งอ้างอิงก่อนนำข้อมูลไปใช้</span><a href="#home">กลับขึ้นด้านบน ↑</a></div>
+  </footer>
+
+  <dialog id="qrDialog" class="qr-dialog"><button class="dialog-close" id="closeQr" aria-label="ปิด">×</button><h2>แบ่งปันเว็บไซต์</h2><p>สแกน QR Code เพื่อเปิดเว็บไซต์นี้</p><div id="qrImage" class="qr-image"></div><button class="button button-dark" id="downloadQr">บันทึก QR Code</button><small>QR Code จะใช้ URL จริงเมื่อเว็บไซต์ถูกเผยแพร่แล้ว</small></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
